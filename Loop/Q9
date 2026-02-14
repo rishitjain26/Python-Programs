@@ -1,0 +1,18 @@
+#WAP to print the prime number b/w 23 to 89
+
+i=23
+while i<90:
+   num=i
+   checkPrime= True
+
+   j=2
+   while j<num: 
+    if num%j==0:
+        checkPrime=False
+        break
+    j+=1
+
+   if checkPrime==True:
+    print(num,"Is Prime")
+   i+=1
+

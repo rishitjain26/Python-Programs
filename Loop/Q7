@@ -1,0 +1,8 @@
+#WAP to check if a given number is a prime number
+
+num=5
+while num%1==0:
+    if num%num==0:
+     print("Prime number")
+else:
+    print("Not prime number")

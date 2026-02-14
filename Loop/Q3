@@ -1,0 +1,7 @@
+#WAP to check all even values b/w 23 to 78
+
+i=23
+while i<79:
+    if i%2==0:
+        print(i)
+    i+=1

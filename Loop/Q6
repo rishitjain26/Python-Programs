@@ -1,0 +1,11 @@
+# WAP to count the digits in the given integer
+
+num = 345
+digit=0
+
+while num>0:
+    num//=10
+    digit+=1
+
+print(digit)
+print(num)

@@ -1,0 +1,10 @@
+#WAP to count even values b/w 23 to 79
+
+
+i=23
+count=0
+while i<79:
+    if i%2==0:
+     count+=1
+    i+=1
+print(count,"Count")
